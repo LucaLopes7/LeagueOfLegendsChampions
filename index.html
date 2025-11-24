@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>LoL Champions - Base de Conhecimento</title>
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/LoL_Icon_Flat_GOLD.svg/1200px-LoL_Icon_Flat_GOLD.svg.png">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>LEAGUE OF LEGENDS</h1>
+            <span>CHAMPIONS</span>
+        </div>
+        
+        <div class="filters-container">
+            <nav class="lane-filters">
+                <button data-lane="Todos" class="active">Todos</button>
+                <button data-lane="Top">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-top.png" alt="Top">
+                    Top
+                </button>
+                <button data-lane="Jungle">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-jungle.png" alt="Jungle">
+                    Jungle
+                </button>
+                <button data-lane="Mid">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-middle.png" alt="Mid">
+                    Mid
+                </button>
+                <button data-lane="ADC">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-bottom.png" alt="ADC">
+                    ADC
+                </button>
+                <button data-lane="Support">
+                    <img src="https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-utility.png" alt="Sup">
+                    Suporte
+                </button>
+            </nav>
+            <nav class="class-filters" id="class-filters">
+                <!-- Filtros de classe serão gerados aqui -->
+            </nav>
+        </div>
+
+        <div class="controls-container">
+            <div class="search-box">
+                <input type="text" id="campo-pesquisa" placeholder="Busque um campeão...">
+            </div>
+            <div class="sort-box">
+                <label for="sort-select">Ordenar por:</label>
+                <select id="sort-select">
+                    <option value="az">A-Z</option>
+                    <option value="za">Z-A</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="loader" class="loader"></div>
+        <section class="card-container" id="card-container">
+            <!-- Cards dos campeões serão gerados aqui -->
+        </section>
+    </main>
+
+    <div id="champion-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="modal-hero" id="modal-hero">
+                <div class="modal-text">
+                    <h2 id="modal-name">Nome do Campeão</h2>
+                    <h3 id="modal-title">O Título do Campeão</h3>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p id="modal-desc">História do campeão...</p>
+                
+                <div class="modal-footer">
+                    <div class="info-group">
+                        <h4>Funções</h4>
+                        <div class="tags-container" id="modal-lanes"></div>
+                    </div>
+                    <div class="info-group">
+                        <h4>Classes</h4>
+                        <div class="tags-container" id="modal-classes"></div>
+                    </div>
+                    <div class="info-group" id="build-group">
+                        <h4>Build Sugerida</h4>
+                        <div class="build-container" id="modal-build"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button id="back-to-top" title="Voltar ao topo">&uarr;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

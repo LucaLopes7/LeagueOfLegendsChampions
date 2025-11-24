@@ -1,0 +1,1722 @@
+[
+  {
+    "nome": "Aatrox",
+    "titulo": "A Espada Darkin",
+    "id_imagem": "Aatrox",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um guerreiro lendário, agora uma entidade corrompida, Aatrox é um Darkin que anseia pelo apocalipse para acabar com seu próprio sofrimento. Ele empunha sua espada senciente para aniquilar toda a criação.",
+    "tags": ["darkin", "sustain", "top"],
+    "build": ["6695", "3047", "3053", "6696", "3065", "6333"]
+  },
+  {
+    "nome": "Ahri",
+    "titulo": "A Raposa de Nove Caudas",
+    "id_imagem": "Ahri",
+    "lanes": ["Mid"],
+    "classes": ["Mago", "Assassino"],
+    "descricao": "Uma vastaya com a aparência de raposa que pode manipular as emoções de sua presa e consumir sua essência vital. Com o tempo, ela aprendeu a sentir empatia, buscando agora viver em harmonia com os mortais.",
+    "tags": ["vastaya", "mobilidade", "charme"],
+    "build": ["6655", "3100", "4645", "3089", "3157", "3135"]
+  },
+  {
+    "nome": "Akali",
+    "titulo": "A Assassina Renegada",
+    "id_imagem": "Akali",
+    "lanes": ["Mid", "Top"],
+    "classes": ["Assassino"],
+    "descricao": "Uma assassina renegada da ordem Kinkou, Akali agora ataca das sombras, executando seus inimigos com kunais e kama. Ela luta para defender Ionia à sua maneira, livre das amarras da tradição.",
+    "tags": ["ninja", "invisibilidade", "ionia"],
+    "build": ["3100", "4645", "3157", "6657", "3089", "3135"]
+  },
+  {
+    "nome": "Akshan",
+    "titulo": "O Sentinela Rebelde",
+    "id_imagem": "Akshan",
+    "lanes": ["Mid", "ADC"],
+    "classes": ["Atirador", "Assassino"],
+    "descricao": "Um Sentinela da Luz com um senso de justiça rebelde, Akshan usa seu carisma e uma arma sagrada para vingar os caídos, podendo até mesmo trazê-los de volta à vida ao abater seus assassinos.",
+    "tags": ["sentinela", "reviver", "gancho"],
+    "build": ["3153", "3006", "3031", "3085", "3036", "3072"]
+  },
+  {
+    "nome": "Alistar",
+    "titulo": "O Minotauro",
+    "id_imagem": "Alistar",
+    "lanes": ["Support"],
+    "classes": ["Tanque", "Suporte"],
+    "descricao": "O mais poderoso guerreiro da tribo dos minotauros, Alistar busca vingança contra o império de Noxus por ter destruído seu clã. Ele usa sua força colossal para proteger os fracos e esmagar seus oponentes.",
+    "tags": ["cc", "engajamento", "cura"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3083"]
+  },
+    {
+    "nome": "Ambessa",
+    "titulo": "Matriarca da Guerra",
+    "id_imagem": "Ambessa",
+    "lanes": ["Top", "Jungle", "Mid"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Como general noxiana, ela incorpora uma combinação mortal de força implacável e determinação destemida em batalha. Seu papel como matriarca não é diferente, exigindo grande astúcia para fortalecer os Medardas sem deixar espaço para fracasso ou compaixão.",
+    "tags": ["medarda", "velocidade", "cortante"],
+    "build": ["3078", "3053", "6695", "6333", "3156", "3047"]
+  },
+  {
+    "nome": "Amumu",
+    "titulo": "A Múmia Triste",
+    "id_imagem": "Amumu",
+    "lanes": ["Jungle", "Support"],
+    "classes": ["Tanque", "Mago"],
+    "descricao": "Uma alma antiga e solitária de Shurima, Amumu é uma múmia amaldiçoada a vagar eternamente em busca de um amigo. Sua tristeza é tão poderosa que se manifesta como uma força mágica devastadora.",
+    "tags": ["shurima", "tristeza", "area"],
+    "build": ["3110", "3111", "3001", "3068", "3190", "4637"]
+  },
+  {
+    "nome": "Anivia",
+    "titulo": "A Criofênix",
+    "id_imagem": "Anivia",
+    "lanes": ["Mid"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Uma semideusa alada e a personificação do inverno em Freljord. Anivia comanda o poder do gelo e da neve para proteger sua terra natal, renascendo das cinzas sempre que é derrotada.",
+    "tags": ["gelo", "freljord", "renascimento"],
+    "build": ["6653", "3157", "4628", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Annie",
+    "titulo": "A Criança Sombria",
+    "id_imagem": "Annie",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Mago"],
+    "descricao": "Uma criança com um poder piromântico imenso e perigoso, Annie é acompanhada por seu urso de pelúcia, Tibbers, que ela pode transformar em um protetor monstruoso e flamejante.",
+    "tags": ["fogo", "tibbers", "burst"],
+    "build": ["6655", "4645", "3089", "3157", "3135", "3020"]
+  },
+  {
+    "nome": "Aphelios",
+    "titulo": "A Arma dos Fiéis",
+    "id_imagem": "Aphelios",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Um assassino Lunari que se comunica através de sua irmã, Alune. Ele empunha um arsenal de cinco armas místicas, alternando entre elas para abater os inimigos de sua fé com uma precisão silenciosa e mortal.",
+    "tags": ["lunari", "armas", "complexo"],
+    "build": ["6671", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Ashe",
+    "titulo": "A Arqueira do Gelo",
+    "id_imagem": "Ashe",
+    "lanes": ["ADC", "Support"],
+    "classes": ["Atirador", "Suporte"],
+    "descricao": "A Mãe de Guerra da tribo Avarosiana e líder de Freljord, Ashe comanda seu povo com sabedoria e um arco encantado de Gelo Verdadeiro. Sua visão é unir as tribos e trazer paz à sua terra gelada.",
+    "tags": ["freljord", "slow", "flecha"],
+    "build": ["3087", "3085", "3031", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Aurelion Sol",
+    "titulo": "O Forjador de Estrelas",
+    "id_imagem": "AurelionSol",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Um dragão cósmico colossal que forja estrelas e galáxias. Enganado e escravizado pelo povo de Targon, ele agora busca sua liberdade, disposto a destruir civilizações para quebrar seus grilhões.",
+    "tags": ["dragão", "estrelas", "espaço"],
+    "build": ["6653", "4628", "3089", "4645", "3135", "3020"]
+  },
+  {
+    "nome": "Azir",
+    "titulo": "O Imperador das Areias",
+    "id_imagem": "Azir",
+    "lanes": ["Mid"],
+    "classes": ["Mago", "Atirador"],
+    "descricao": "O antigo imperador de Shurima, traído e morto, que renasceu como um ser Ascendente. Azir busca restaurar a glória de seu império, comandando legiões de soldados de areia com poder absoluto.",
+    "tags": ["shurima", "soldados", "imperador"],
+    "build": ["3124", "3020", "3089", "4645", "3135", "3157"]
+  },
+  {
+    "nome": "Aurora",
+    "titulo": "A Bruxa Entre Mundos",
+    "id_imagem": "Aurora",
+    "lanes": ["Top", "Jungle"],
+    "classes": ["Lutador", "Mago"],
+    "descricao": "Uma vastaya de Freljord com a habilidade de ver o véu entre o mundo espiritual e o material. Aurora salta entre os reinos, usando sua magia para ajudar os espíritos e lutar contra aqueles que perturbam o equilíbrio.",
+    "tags": ["vastaya", "espiritos", "freljord"],
+    "build": ["6653", "3115", "3157", "4645", "3089", "3111"]
+  },
+  {
+    "nome": "Bardo",
+    "titulo": "O Protetor Andarilho",
+    "id_imagem": "Bard",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Um andarilho cósmico que viaja entre dimensões para manter o equilíbrio do universo. Bard intervém em Runeterra apenas quando artefatos de grande poder ameaçam a ordem natural das coisas.",
+    "tags": ["sinos", "jornada", "roaming"],
+    "build": ["3107", "3117", "3190", "3179", "3011", "4646"]
+  },
+  {
+    "nome": "Bel'Veth",
+    "titulo": "A Imperatriz do Vazio",
+    "id_imagem": "Belveth",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador"],
+    "descricao": "A Imperatriz do Vazio, uma entidade nascida da essência de uma cidade inteira consumida. Bel'Veth é uma mente senciente que planeja devorar Runeterra para criar um novo universo corrompido à sua imagem.",
+    "tags": ["vazio", "velocidade", "transformação"],
+    "build": ["3153", "6672", "3053", "3091", "3071", "3047"]
+  },
+  {
+    "nome": "Blitzcrank",
+    "titulo": "O Grande Golem a Vapor",
+    "id_imagem": "Blitzcrank",
+    "lanes": ["Support"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um golem a vapor de Zaun, originalmente criado para lidar com resíduos tóxicos, mas que desenvolveu consciência. Blitzcrank agora usa sua força e seu gancho para proteger os mais necessitados da cidade.",
+    "tags": ["zaun", "robot", "puxão"],
+    "build": ["3190", "3109", "3066", "3117", "3800", "3083"]
+  },
+  {
+    "nome": "Brand",
+    "titulo": "A Vingança Flamejante",
+    "id_imagem": "Brand",
+    "lanes": ["Support", "Mid", "Jungle"],
+    "classes": ["Mago"],
+    "descricao": "Uma criatura de pura chama e vingança, Brand já foi um homem que se corrompeu ao tentar dominar o poder de uma Runa Global. Agora, ele é uma força da natureza que busca queimar o mundo.",
+    "tags": ["fogo", "dot", "explosão"],
+    "build": ["6653", "3157", "4629", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Braum",
+    "titulo": "O Coração de Freljord",
+    "id_imagem": "Braum",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Tanque"],
+    "descricao": "Um herói de Freljord com um coração tão grande quanto seus músculos. Armado com um escudo encantado, Braum viaja pela tundra gelada protegendo os inocentes e inspirando todos com sua alegria contagiante.",
+    "tags": ["escudo", "bigode", "proteção"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3047"]
+  },
+  {
+    "nome": "Briar",
+    "titulo": "A Fome Contida",
+    "id_imagem": "Briar",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Uma arma viva criada pela Rosa Negra, Briar tem uma sede de sangue incontrolável. Após falhar em sua missão, ela agora tenta controlar seu frenesi enquanto explora o mundo com uma curiosidade faminta.",
+    "tags": ["frenesi", "sangue", "mergulho"],
+    "build": ["6676", "3071", "3053", "3143", "3026", "3047"]
+  },
+  {
+    "nome": "Caitlyn",
+    "titulo": "A Xerife de Piltover",
+    "id_imagem": "Caitlyn",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "A Xerife de Piltover, conhecida por sua inteligência e precisão impecável com seu rifle hextec. Caitlyn é a principal defensora da lei na Cidade do Progresso, caçando criminosos com determinação.",
+    "tags": ["piltover", "sniper", "armadilha"],
+    "build": ["6671", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Camille",
+    "titulo": "A Sombra de Aço",
+    "id_imagem": "Camille",
+    "lanes": ["Top"],
+    "classes": ["Lutador"],
+    "descricao": "A principal agente do Clã Ferros, Camille é uma espiã de elite que transformou seu corpo em uma arma hextec. Ela opera acima da lei para manter a ordem e o poder de sua família em Piltover.",
+    "tags": ["pernas", "precisão", "hextech"],
+    "build": ["3078", "3053", "3143", "3071", "3026", "3047"]
+  },
+  {
+    "nome": "Cassiopeia",
+    "titulo": "O Abraço da Serpente",
+    "id_imagem": "Cassiopeia",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Uma nobre de Noxus transformada em uma criatura peçonhenta, meio mulher, meio serpente. Amaldiçoada por sua traição, ela agora usa seu veneno mortal e seu olhar petrificante a serviço do império.",
+    "tags": ["veneno", "petrificar", "noxus"],
+    "build": ["6653", "4628", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Cho'Gath",
+    "titulo": "O Terror do Vazio",
+    "id_imagem": "Chogath",
+    "lanes": ["Top"],
+    "classes": ["Tanque", "Mago"],
+    "descricao": "Uma criatura monstruosa do Vazio, Cho'Gath é um ser que cresce infinitamente ao consumir matéria. Seu desejo é devorar toda a vida em Runeterra, deixando apenas o silêncio e o terror.",
+    "tags": ["vazio", "devorar", "silencio"],
+    "build": ["6662", "3111", "3083", "3068", "3110", "3143"]
+  },
+  {
+    "nome": "Corki",
+    "titulo": "O Bombardeiro Ousado",
+    "id_imagem": "Corki",
+    "lanes": ["Mid"],
+    "classes": ["Atirador"],
+    "descricao": "Um piloto yordle veterano e membro dos Serpentes Gritantes. Corki voa em sua aeronave de ataque, a ROFL-cóptero, patrulhando os céus de Bandópolis com um arsenal de mísseis e bombas.",
+    "tags": ["yordle", "pacote", "dano magico"],
+    "build": ["3078", "6672", "4645", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Darius",
+    "titulo": "A Mão de Noxus",
+    "id_imagem": "Darius",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "A Mão de Noxus, o comandante mais temido e respeitado do império. Darius lidera a Legião Trifariana com força implacável, unindo Noxus sob uma visão de poder e disciplina, sem tolerar fraquezas.",
+    "tags": ["noxus", "dunk", "sangramento"],
+    "build": ["3078", "3053", "3143", "3068", "3026", "3047"]
+  },
+  {
+    "nome": "Diana",
+    "titulo": "O Escárnio da Lua",
+    "id_imagem": "Diana",
+    "lanes": ["Jungle", "Mid"],
+    "classes": ["Lutador", "Mago"],
+    "descricao": "O avatar do poder da lua, Diana já foi uma fiel da tribo Solari, mas foi rejeitada por suas crenças. Agora, ela luta como uma guerreira dos Lunari, buscando destruir aqueles que negam o poder da noite.",
+    "tags": ["lunari", "lua", "dash"],
+    "build": ["3100", "3115", "3157", "4645", "3089", "3020"]
+  },
+  {
+    "nome": "Dr. Mundo",
+    "titulo": "O Louco de Zaun",
+    "id_imagem": "DrMundo",
+    "lanes": ["Top", "Jungle"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um homem que se acredita ser um médico, mas que na verdade é um monstro roxo e homicida de Zaun. Dr. Mundo 'trata' seus pacientes com métodos brutais, regenerando-se de qualquer ferimento.",
+    "tags": ["cura", "imortal", "zaun"],
+    "build": ["3068", "3111", "3083", "3143", "3065", "6662"]
+  },
+  {
+    "nome": "Draven",
+    "titulo": "O Carrasco de Noxus",
+    "id_imagem": "Draven",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Um carrasco e showman de Noxus, Draven anseia por atenção e aclamação. Ele transformou as execuções em um espetáculo, deleitando as multidões com seu estilo extravagante e seus machados giratórios.",
+    "tags": ["machados", "ego", "noxus"],
+    "build": ["6676", "3031", "3033", "3072", "3036", "3006"]
+  },
+  {
+    "nome": "Ekko",
+    "titulo": "O Rapaz que Quebrou o Tempo",
+    "id_imagem": "Ekko",
+    "lanes": ["Jungle", "Mid"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "Um gênio das ruas de Zaun, Ekko inventou o Revo-Z, um dispositivo que lhe permite manipular o tempo. Ele usa essa vantagem para proteger seus amigos e corrigir os erros do passado, sempre um passo à frente.",
+    "tags": ["tempo", "zaun", "cronoquebra"],
+    "build": ["3100", "3115", "3089", "4645", "3157", "3020"]
+  },
+  {
+    "nome": "Elise",
+    "titulo": "A Aranha Rainha",
+    "id_imagem": "Elise",
+    "lanes": ["Jungle"],
+    "classes": ["Mago", "Assassino"],
+    "descricao": "A rainha de um culto na Ilha das Sombras, Elise adora o deus-aranha Vilemaw. Ela atrai seguidores com promessas de poder, apenas para sacrificá-los em troca de juventude eterna e a habilidade de se transformar em uma aranha aterrorizante.",
+    "tags": ["aranha", "casulo", "transformação"],
+    "build": ["4645", "3100", "3157", "3135", "3089", "3020"]
+  },
+  {
+    "nome": "Evelynn",
+    "titulo": "O Abraço da Agonia",
+    "id_imagem": "Evelynn",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino", "Mago"],
+    "descricao": "Um demônio primordial da agonia, Evelynn atrai suas presas com a aparência de uma mulher sedutora. Ela se deleita com a dor e o sofrimento, revelando sua forma demoníaca apenas no momento final de êxtase e terror.",
+    "tags": ["demonio", "invisibilidade", "charme"],
+    "build": ["3100", "3020", "4645", "3089", "3135", "3157"]
+  },
+  {
+    "nome": "Ezreal",
+    "titulo": "O Explorador Pródigo",
+    "id_imagem": "Ezreal",
+    "lanes": ["ADC"],
+    "classes": ["Atirador", "Mago"],
+    "descricao": "Um explorador audacioso de Piltover, Ezreal viaja pelo mundo em busca de artefatos perdidos. Com sua manopla mágica, ele dispara rajadas de energia arcana enquanto escapa de situações perigosas com um sorriso no rosto.",
+    "tags": ["skillshot", "mapa", "luva"],
+    "build": ["3078", "3124", "3006", "3161", "3036", "3026"]
+  },
+  {
+    "nome": "Fiddlesticks",
+    "titulo": "O Terror Ancestral",
+    "id_imagem": "FiddleSticks",
+    "lanes": ["Jungle"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Um demônio ancestral que personifica o medo. Fiddlesticks é uma coleção de sussurros e lendas que ganha forma para caçar. Ele ataca do escuro, imitando vozes familiares para aterrorizar suas vítimas antes do golpe final.",
+    "tags": ["medo", "espantalho", "surpresa"],
+    "build": ["6657", "3157", "4645", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Fiora",
+    "titulo": "A Grande Duelista",
+    "id_imagem": "Fiora",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "A duelista mais temida de Demacia, Fiora assumiu o controle de sua família e se dedica a restaurar sua honra. Com sua rapieira, ela desafia qualquer um que ouse questionar sua habilidade, buscando a perfeição na arte da espada.",
+    "tags": ["duelo", "frança", "demacia"],
+    "build": ["3133", "3053", "3072", "3026", "3181", "3047"]
+  },
+  {
+    "nome": "Fizz",
+    "titulo": "O Trapaceiro das Marés",
+    "id_imagem": "Fizz",
+    "lanes": ["Mid"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "Um yordle anfíbio e brincalhão que habita os recifes de Águas de Sentina. Fizz é um mestre da agilidade e do engano, usando seu tridente e a ajuda de criaturas marinhas para pregar peças e derrotar seus inimigos.",
+    "tags": ["peixe", "troll", "agua"],
+    "build": ["3100", "3157", "4645", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Galio",
+    "titulo": "O Colosso",
+    "id_imagem": "Galio",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Tanque", "Mago"],
+    "descricao": "Um colosso de petricita, um material anti-magia, criado para proteger Demacia. Galio permanece como uma estátua até ser despertado pela presença de magia poderosa, momento em que ele se ergue para defender seu reino com entusiasmo.",
+    "tags": ["demacia", "antimagia", "colosso"],
+    "build": ["3001", "3111", "3190", "3157", "3110", "4637"]
+  },
+  {
+    "nome": "Gangplank",
+    "titulo": "O Terror dos Mares",
+    "id_imagem": "Gangplank",
+    "lanes": ["Top"],
+    "classes": ["Lutador"],
+    "descricao": "O antigo rei dos piratas de Águas de Sentina, dado como morto após uma traição. Gangplank sobreviveu e agora, mais brutal do que nunca, está determinado a reconquistar seu título e se vingar de seus inimigos.",
+    "tags": ["pirata", "barril", "bilgewater"],
+    "build": ["3078", "3033", "3031", "3036", "3142", "3158"]
+  },
+  {
+    "nome": "Garen",
+    "titulo": "O Poder de Demacia",
+    "id_imagem": "Garen",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "O Poder de Demacia, um guerreiro nobre e líder da Vanguarda Destemida. Garen protege seu reino com uma fé inabalável na justiça e uma espada forjada para executar os inimigos de sua nação.",
+    "tags": ["demacia", "justiça", "girar"],
+    "build": ["3078", "3033", "3143", "3068", "3053", "3047"]
+  },
+  {
+    "nome": "Gnar",
+    "titulo": "O Yordle Pré-Histórico",
+    "id_imagem": "Gnar",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um yordle pré-histórico que ficou congelado por milênios. Gnar é curioso e brincalhão, mas quando sua raiva aumenta, ele se transforma em uma besta colossal com uma força destrutiva incontrolável.",
+    "tags": ["mega", "yordle", "transformação"],
+    "build": ["3078", "3071", "3143", "3068", "3053", "3047"]
+  },
+  {
+    "nome": "Gragas",
+    "titulo": "O Badernista",
+    "id_imagem": "Gragas",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Lutador", "Mago"],
+    "descricao": "Um mestre cervejeiro robusto e barulhento em uma busca pela bebida perfeita. Gragas viaja por Freljord, usando seu barril de hidromel mágico tanto para celebrar quanto para iniciar brigas explosivas.",
+    "tags": ["barril", "bebado", "explosão"],
+    "build": ["3100", "4645", "3157", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Graves",
+    "titulo": "O Foragido",
+    "id_imagem": "Graves",
+    "lanes": ["Jungle"],
+    "classes": ["Atirador"],
+    "descricao": "Um mercenário, ladrão e jogador de Águas de Sentina, conhecido por sua espingarda de cano duplo, 'Destino'. Graves é um fora-da-lei durão que não hesita em usar força bruta para conseguir o que quer.",
+    "tags": ["espingarda", "foragido", "bilgewater"],
+    "build": ["6676", "3033", "3031", "3072", "3036", "3047"]
+  },
+  {
+    "nome": "Gwen",
+    "titulo": "A Costureira Encantada",
+    "id_imagem": "Gwen",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Uma boneca que ganhou vida graças à magia da Névoa Sagrada. Gwen empunha as ferramentas que a criaram — tesoura, agulhas e linha — para lutar contra a Névoa Negra e proteger os inocentes.",
+    "tags": ["boneca", "tesoura", "névoa"],
+    "build": ["3124", "3115", "3089", "4645", "3157", "3020"]
+  },
+  {
+    "nome": "Hwei",
+    "titulo": "O Visionário",
+    "id_imagem": "Hwei",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Um pintor melancólico de Ionia que usa sua arte como arma. Hwei canaliza suas emoções em três temas distintos — Desastre, Serenidade e Tormento — para criar feitiços devastadores e expressivos.",
+    "tags": ["arte", "ionia", "complexo"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Hecarim",
+    "titulo": "A Sombra da Guerra",
+    "id_imagem": "Hecarim",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Uma fusão espectral de homem e cavalo, Hecarim é a vanguarda da Ilha das Sombras. Ele lidera a Carga dos Mortos, um cavaleiro amaldiçoado a esmagar as almas dos vivos sob seus cascos de ferro.",
+    "tags": ["cavalo", "fantasma", "velocidade"],
+    "build": ["3161", "3071", "3133", "3053", "3065", "3111"]
+  },
+  {
+    "nome": "Heimerdinger",
+    "titulo": "O Inventor Idolatrado",
+    "id_imagem": "Heimerdinger",
+    "lanes": ["Mid", "Top", "Support"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Um cientista yordle brilhante e excêntrico de Piltover. Heimerdinger acredita que a ciência é a chave para a evolução, criando torretas, granadas e outras invenções para provar suas teorias.",
+    "tags": ["torreta", "yordle", "inventor"],
+    "build": ["6653", "3157", "3089", "4629", "3135", "3020"]
+  },
+  {
+    "nome": "Irelia",
+    "titulo": "A Dançarina das Lâminas",
+    "id_imagem": "Irelia",
+    "lanes": ["Top", "Mid"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Uma defensora de Ionia que usa telecinese para controlar um conjunto de lâminas mortais. Irelia se tornou um símbolo da resistência contra a invasão de Noxus, liderando seu povo com uma dança de aço.",
+    "tags": ["ionia", "laminas", "dança"],
+    "build": ["3153", "3053", "3091", "3071", "3026", "3047"]
+  },
+  {
+    "nome": "Illaoi",
+    "titulo": "A Sacerdotisa Cráquem",
+    "id_imagem": "Illaoi",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "A Sacerdotisa Cráquem, porta-voz da deusa Nagacáburos. Illaoi usa um ídolo sagrado para arrancar a alma de seus inimigos, testando sua força espiritual e esmagando-os com tentáculos espectrais.",
+    "tags": ["tentaculos", "deusa", "teste"],
+    "build": ["6695", "3053", "3071", "3143", "3065", "3047"]
+  },
+  {
+    "nome": "Ivern",
+    "titulo": "O Pai do Verde",
+    "id_imagem": "Ivern",
+    "lanes": ["Jungle"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Conhecido como o Pai do Verde, Ivern é uma árvore senciente que protege as florestas de Runeterra. Ele liberta os monstros da selva em vez de matá-los, cultivando a vida com a ajuda de sua amiga Margarida.",
+    "tags": ["arvore", "amigo", "natureza"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "3114"]
+  },
+  {
+    "nome": "Janna",
+    "titulo": "A Fúria da Tormenta",
+    "id_imagem": "Janna",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Um espírito elemental do vento que protege os oprimidos de Zaun. Janna usa o poder das tempestades para proteger seus aliados com vendavais e curar suas feridas, oferecendo um sopro de esperança na cidade cinzenta.",
+    "tags": ["vento", "proteção", "cura"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Jarvan IV",
+    "titulo": "O Exemplo de Demacia",
+    "id_imagem": "JarvanIV",
+    "lanes": ["Jungle"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "O príncipe herdeiro de Demacia, Jarvan IV é um guerreiro exemplar que lidera seus soldados no campo de batalha. Ele luta com a lança de seus ancestrais, determinado a provar seu valor e honrar seu reino.",
+    "tags": ["demacia", "principe", "cataclisma"],
+    "build": ["6695", "3071", "3053", "3161", "3026", "3047"]
+  },
+  {
+    "nome": "Jax",
+    "titulo": "O Grão-Mestre das Armas",
+    "id_imagem": "Jax",
+    "lanes": ["Top", "Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "O último mestre de armas de Icathia, Jax é um lutador lendário que se autoimpôs o desafio de lutar apenas com um poste de luz. Ele viaja por Runeterra em busca de oponentes dignos para testar sua força.",
+    "tags": ["poste", "icathia", "duelo"],
+    "build": ["3078", "6695", "3053", "3153", "3181", "3111"]
+  },
+  {
+    "nome": "Jayce",
+    "titulo": "O Defensor do Amanhã",
+    "id_imagem": "Jayce",
+    "lanes": ["Top", "Mid"],
+    "classes": ["Lutador", "Atirador"],
+    "descricao": "O Defensor do Amanhã, um inventor brilhante de Piltover. Jayce empunha seu Martelo de Mercúrio, uma arma transformadora de sua própria criação, para proteger sua cidade de ameaças como o cientista zaunita Viktor.",
+    "tags": ["piltover", "martelo", "transformação"],
+    "build": ["6696", "3124", "3142", "3036", "3071", "3158"]
+  },
+  {
+    "nome": "Jhin",
+    "titulo": "O Virtuoso",
+    "id_imagem": "Jhin",
+    "lanes": ["ADC"],
+    "classes": ["Atirador", "Mago"],
+    "descricao": "Um psicopata meticuloso que vê o assassinato como uma forma de arte. Jhin viaja por Ionia, orquestrando mortes brutais e belas com sua arma, 'Sussurro', deixando um rastro de corpos como sua obra-prima.",
+    "tags": ["quatro", "arte", "mascara"],
+    "build": ["6671", "3031", "3085", "3036", "3072", "3009"]
+  },
+  {
+    "nome": "Jinx",
+    "titulo": "O Gatilho Desenfreado",
+    "id_imagem": "Jinx",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma criminosa maníaca e impulsiva de Zaun, Jinx vive para causar o caos. Armada com um arsenal de explosivos e armas personalizadas, ela espalha pânico e destruição por onde passa, especialmente em Piltover.",
+    "tags": ["zaun", "caos", "explosão"],
+    "build": ["6671", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "K'Sante",
+    "titulo": "O Orgulho de Nazumah",
+    "id_imagem": "KSante",
+    "lanes": ["Top"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "O Orgulho de Nazumah, K'Sante é um guerreiro que lidera seu povo na caça a monstros colossais. Ele usa armas forjadas a partir das criaturas que abate, defendendo sua cidade-estado com orgulho e poder.",
+    "tags": ["shurima", "monstros", "defensor"],
+    "build": ["6662", "3111", "3083", "3110", "3068", "3190"]
+  },
+  {
+    "nome": "Kai'Sa",
+    "titulo": "A Filha do Vazio",
+    "id_imagem": "Kaisa",
+    "lanes": ["ADC"],
+    "classes": ["Atirador", "Assassino"],
+    "descricao": "Arrastada para o Vazio quando criança, Kai'Sa sobreviveu ao se fundir com uma criatura do Vazio, tornando-se uma caçadora letal. Ela vive entre dois mundos, lutando para proteger a humanidade da escuridão que a consome.",
+    "tags": ["vazio", "evolução", "sobrevivente"],
+    "build": ["3087", "3124", "3006", "4645", "3089", "3157"]
+  },
+  {
+    "nome": "Kalista",
+    "titulo": "A Lança da Vingança",
+    "id_imagem": "Kalista",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Um espírito imortal da vingança, Kalista é a personificação da retribuição. Traída e assassinada, ela agora oferece pactos aos que foram traídos, caçando os culpados com suas lanças espectrais.",
+    "tags": ["vingança", "lança", "pacto"],
+    "build": ["3153", "3085", "3031", "3072", "3006", "3026"]
+  },
+  {
+    "nome": "Karma",
+    "titulo": "A Iluminada",
+    "id_imagem": "Karma",
+    "lanes": ["Support", "Mid"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "A personificação viva de Ionia, Karma é a hospedeira de um espírito antigo de sabedoria e poder. Ela é uma líder espiritual que usa sua magia para proteger seu povo e manter o equilíbrio nas Primeiras Terras.",
+    "tags": ["ionia", "mantra", "escudo"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Karthus",
+    "titulo": "A Voz da Morte",
+    "id_imagem": "Karthus",
+    "lanes": ["Jungle"],
+    "classes": ["Mago"],
+    "descricao": "Um lich que se entregou voluntariamente à não-vida na Ilha das Sombras. Karthus é o arauto da morte, vendo a mortalidade como uma prisão e cantando hinos que trazem o doce esquecimento a todos que os ouvem.",
+    "tags": ["morte", "requiem", "lich"],
+    "build": ["6653", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Kassadin",
+    "titulo": "O Andarilho do Vazio",
+    "id_imagem": "Kassadin",
+    "lanes": ["Mid"],
+    "classes": ["Assassino", "Mago"],
+    "descricao": "Um homem cuja família foi consumida pelo Vazio. Kassadin se armou com artefatos arcanos e se expôs à corrupção do Vazio para lutar contra ele, tornando-se um caçador implacável das criaturas abissais.",
+    "tags": ["vazio", "antimagia", "teleporte"],
+    "build": ["6653", "3157", "4628", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Katarina",
+    "titulo": "A Lâmina Sinistra",
+    "id_imagem": "Katarina",
+    "lanes": ["Mid"],
+    "classes": ["Assassino", "Mago"],
+    "descricao": "A assassina mais renomada de Noxus, Katarina é uma mestra das adagas e da velocidade. Ela executa suas missões com uma precisão letal, desaparecendo e reaparecendo no campo de batalha para eliminar seus alvos.",
+    "tags": ["noxus", "adagas", "reset"],
+    "build": ["4645", "3100", "3157", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Kayn",
+    "titulo": "O Ceifador das Sombras",
+    "id_imagem": "Kayn",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Um mestre da magia das sombras que empunha uma arma Darkin senciente chamada Rhaast. Kayn luta constantemente pelo controle, podendo sucumbir ao Darkin ou dominar a arma para se tornar o Assassino das Sombras.",
+    "tags": ["darkin", "foice", "paredes"],
+    "build": ["6696", "3071", "3142", "3053", "3065", "3111"]
+  },
+  {
+    "nome": "Kayle",
+    "titulo": "A Justa",
+    "id_imagem": "Kayle",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Suporte"],
+    "descricao": "A personificação da justiça divina, Kayle é uma guerreira alada que ascendeu aos céus. Ela julga os mortais com sua espada flamejante, buscando purificar o mundo de toda a corrupção, mesmo que isso signifique destruir tudo.",
+    "tags": ["divino", "justiça", "invulnerabilidade"],
+    "build": ["3124", "3115", "3089", "4645", "3135", "3006"]
+  },
+  {
+    "nome": "Kha'Zix",
+    "titulo": "O Ceifador do Vazio",
+    "id_imagem": "Khazix",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino"],
+    "descricao": "Uma criatura do Vazio obcecada pela evolução. Kha'Zix caça as presas mais perigosas de Runeterra, absorvendo suas características para se tornar o predador perfeito. Ele se adapta a cada luta, evoluindo para superar seus inimigos.",
+    "tags": ["inseto", "evolução", "pulo"],
+    "build": ["6696", "3142", "3179", "3071", "3026", "3158"]
+  },
+  {
+    "nome": "Kennen",
+    "titulo": "O Coração da Tempestade",
+    "id_imagem": "Kennen",
+    "lanes": ["Top"],
+    "classes": ["Mago", "Atirador"],
+    "descricao": "O Coração da Tempestade e membro da ordem Kinkou, Kennen é um yordle que domina a magia elétrica. Com velocidade estonteante, ele patrulha o equilíbrio entre os reinos espiritual e material de Ionia.",
+    "tags": ["yordle", "eletrico", "ninja"],
+    "build": ["4633", "4645", "3157", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Kindred",
+    "titulo": "Os Caçadores Eternos",
+    "id_imagem": "Kindred",
+    "lanes": ["Jungle"],
+    "classes": ["Atirador"],
+    "descricao": "A personificação da morte em Runeterra, Kindred é um duo composto pela Ovelha, que oferece uma morte rápida, e o Lobo, que caça aqueles que fogem de seu destino. Juntos, eles são o fim de todas as coisas.",
+    "tags": ["morte", "caça", "lobo"],
+    "build": ["3078", "3071", "3053", "3091", "3153", "3006"]
+  },
+  {
+    "nome": "Kled",
+    "titulo": "O Cavaleiro Intratável",
+    "id_imagem": "Kled",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um guerreiro yordle extremamente violento e leal a Noxus. Kled cavalga sua montaria imortal e covarde, Skaarl, defendendo seu território com uma fúria implacável e um vocabulário chulo.",
+    "tags": ["yordle", "skaarl", "noxus"],
+    "build": ["6696", "3071", "3133", "3053", "3026", "3047"]
+  },
+  {
+    "nome": "Kog'Maw",
+    "titulo": "A Boca do Abismo",
+    "id_imagem": "KogMaw",
+    "lanes": ["ADC"],
+    "classes": ["Atirador", "Mago"],
+    "descricao": "Uma criatura curiosa e faminta do Vazio, Kog'Maw explora Runeterra movido por um apetite insaciável. Ele cospe um lodo cáustico que derrete tudo o que toca, analisando suas presas antes de devorá-las.",
+    "tags": ["vazio", "artilharia", "cuspe"],
+    "build": ["3153", "3124", "3085", "3031", "3036", "3006"]
+  },
+  {
+    "nome": "Lee Sin",
+    "titulo": "O Monge Cego",
+    "id_imagem": "LeeSin",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Um monge guerreiro de Ionia que canaliza o espírito do dragão para superar sua cegueira. Lee Sin é um mestre das artes marciais, usando ondas sônicas e chutes poderosos para proteger sua terra natal.",
+    "tags": ["insec", "monge", "chute"],
+    "build": ["6696", "3071", "3053", "3161", "3026", "3111"]
+  },
+  {
+    "nome": "LeBlanc",
+    "titulo": "A Farsante",
+    "id_imagem": "Leblanc",
+    "lanes": ["Mid"],
+    "classes": ["Assassino", "Mago"],
+    "descricao": "A matriarca da Rosa Negra, uma sociedade secreta que manipula os assuntos de Noxus desde sua fundação. LeBlanc é uma mestra da ilusão e do engano, cuja verdadeira identidade e intenções são um mistério.",
+    "tags": ["ilusão", "engano", "noxus"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Leona",
+    "titulo": "A Alvorada Radiante",
+    "id_imagem": "Leona",
+    "lanes": ["Support"],
+    "classes": ["Tanque", "Suporte"],
+    "descricao": "A Alvorada Radiante, uma guerreira sagrada da tribo Solari. Leona é o avatar do sol, empunhando sua espada e escudo para proteger o Monte Targon com a luz e o fogo celestiais.",
+    "tags": ["sol", "solari", "stuns"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3047"]
+  },
+  {
+    "nome": "Lillia",
+    "titulo": "O Tímido Florescer",
+    "id_imagem": "Lillia",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Mago"],
+    "descricao": "Um fauno feérico tímido de Ionia, nascida de uma Árvore dos Sonhos. Lillia viaja pelo mundo, coletando os sonhos dos mortais para nutrir sua árvore-mãe e entender a humanidade que tanto a fascina.",
+    "tags": ["sonhos", "velocidade", "cervo"],
+    "build": ["6653", "3157", "4629", "3089", "3135", "3111"]
+  },
+  {
+    "nome": "Lissandra",
+    "titulo": "A Bruxa Gélida",
+    "id_imagem": "Lissandra",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "A Bruxa Gélida de Freljord, líder da tribo Praeglacius. Lissandra busca poder e imortalidade através da magia do Gelo Verdadeiro, planejando congelar o mundo para conter a ameaça do Vazio.",
+    "tags": ["gelo", "freljord", "bruxa"],
+    "build": ["6655", "4645", "3157", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Lulu",
+    "titulo": "A Fada Feiticeira",
+    "id_imagem": "Lulu",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Uma feiticeira yordle que vive em seu próprio mundo de fantasia. Acompanhada por seu amigo Pix, Lulu distorce a realidade com sua magia, transformando pessoas em animais e fazendo flores crescerem em armas.",
+    "tags": ["pix", "roxo", "yordle"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Lucian",
+    "titulo": "O Purificador",
+    "id_imagem": "Lucian",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Um Sentinela da Luz que caça os mortos-vivos da Névoa Negra. Lucian empunha duas pistolas de relíquia, uma sua e outra de sua falecida esposa, Senna, em uma busca implacável por vingança contra Thresh.",
+    "tags": ["sentinela", "pistolas", "dash"],
+    "build": ["3087", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Lux",
+    "titulo": "A Dama da Luz",
+    "id_imagem": "Lux",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Uma maga de Demacia, um reino onde a magia é proibida. Lux esconde seus poderes de luz, mas secretamente os usa para proteger seu povo, sonhando com um futuro onde os magos sejam aceitos.",
+    "tags": ["luz", "laser", "demacia"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Malphite",
+    "titulo": "O Fragmento do Monólito",
+    "id_imagem": "Malphite",
+    "lanes": ["Top", "Mid", "Support"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um fragmento de um monólito de outro mundo, Malphite é uma criatura de pedra viva. Ele nasceu para impor a ordem e agora luta para manter o equilíbrio em Runeterra, um mundo que ele vê como caótico.",
+    "tags": ["pedra", "montanha", "ult"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Malzahar",
+    "titulo": "O Profeta do Vazio",
+    "id_imagem": "Malzahar",
+    "lanes": ["Mid"],
+    "classes": ["Mago", "Assassino"],
+    "descricao": "Um profeta que viu o poder do Vazio e se tornou seu arauto. Malzahar acredita que a aniquilação total é a única salvação para Runeterra e usa seus poderes para abrir portais e invocar criaturas do abismo.",
+    "tags": ["vazio", "profeta", "supressão"],
+    "build": ["6653", "4628", "3089", "4629", "3135", "3020"]
+  },
+  {
+    "nome": "Maokai",
+    "titulo": "O Ente Sinistro",
+    "id_imagem": "Maokai",
+    "lanes": ["Jungle", "Support"],
+    "classes": ["Tanque", "Mago"],
+    "descricao": "Um antigo espírito da natureza transformado em um ente retorcido pela Ruína da Ilha das Sombras. Maokai luta contra a Névoa Negra, usando seu poder sobre a natureza para tentar restaurar a vida em sua terra amaldiçoada.",
+    "tags": ["arvore", "cura", "raiz"],
+    "build": ["3190", "3111", "3083", "3110", "3068", "3109"]
+  },
+  {
+    "nome": "Master Yi",
+    "titulo": "O Espadachim Wuju",
+    "id_imagem": "MasterYi",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "O último mestre da arte marcial Wuju, Master Yi se dedica a preservar o legado de seu povo. Com sua espada e óculos especiais, ele ataca com uma velocidade sobre-humana, tornando-se um borrão mortal no campo de batalha.",
+    "tags": ["alpha", "velocidade", "wuju"],
+    "build": ["3153", "3124", "3053", "3091", "3026", "3006"]
+  },
+    {
+    "nome": "Mel",
+    "titulo": "O Reflexo da Alma",
+    "id_imagem": "Mel",
+    "lanes": ["Mid","Support"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Mel Medarda é a suposta herdeira da família Medarda, que já foi uma das mais poderosas em Noxus. Sob a aparência de uma aristocrata elegante, ela esconde uma política talentosa que faz questão de saber cada detalhe a respeito de todas as pessoas que conhece..",
+    "tags": ["medarda", "mago", "politica"],
+    "build": ["4646", "2065", "3117", "3107", "3179", "3050"]
+  },
+  {
+    "nome": "Milio",
+    "titulo": "A Chama Gentil",
+    "id_imagem": "Milio",
+    "lanes": ["Support"],
+    "classes": ["Suporte"],
+    "descricao": "Um jovem e otimista de Ixtal que domina o axioma do fogo de uma forma única: para curar. Acompanhado por suas 'fuemigos', pequenas chamas sencientes, Milio viaja para provar seu valor e ajudar quem precisa.",
+    "tags": ["cura", "fogo", "ixtal"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Miss Fortune",
+    "titulo": "A Caçadora de Recompensas",
+    "id_imagem": "MissFortune",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma capitã pirata de Águas de Sentina, famosa por sua beleza e crueldade. Após testemunhar o assassinato de sua família por Gangplank, Sarah Fortune busca vingança e controle sobre a cidade portuária.",
+    "tags": ["pirata", "tiros", "bilgewater"],
+    "build": ["6676", "3031", "3033", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Mordekaiser",
+    "titulo": "O Revenã de Ferro",
+    "id_imagem": "Mordekaiser",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Mago"],
+    "descricao": "Um suserano brutal de uma era passada, Mordekaiser foi traído e banido para o pós-vida. Lá, ele construiu seu próprio império, o Reino da Morte, e agora retorna para reivindicar o mundo dos vivos.",
+    "tags": ["metal", "morte", "reino"],
+    "build": ["4633", "6653", "3157", "3089", "3135", "3111"]
+  },
+  {
+    "nome": "Morgana",
+    "titulo": "A Caída",
+    "id_imagem": "Morgana",
+    "lanes": ["Support", "Mid", "Jungle"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Irmã de Kayle, Morgana escolheu abraçar sua humanidade em vez de sua herança divina. Ela usa magia sombria para punir os corruptos e proteger aqueles que foram rejeitados, acreditando na reabilitação em vez da punição eterna.",
+    "tags": ["snare", "escudo", "demacia"],
+    "build": ["4646", "3157", "3117", "3107", "3179", "3050"]
+  },
+  {
+    "nome": "Naafiri",
+    "titulo": "A Matilha de Mil Presas",
+    "id_imagem": "Naafiri",
+    "lanes": ["Mid"],
+    "classes": ["Assassino"],
+    "descricao": "Uma Darkin cuja consciência foi fragmentada e aprisionada em adagas. Libertada, ela possuiu uma matilha de cães do deserto, tornando-se uma mente coletiva. Naafiri agora caça para encontrar e unir seus irmãos Darkin.",
+    "tags": ["darkin", "matilha", "cachorro"],
+    "build": ["6696", "3142", "3179", "3071", "3026", "3158"]
+  },
+  {
+    "nome": "Nami",
+    "titulo": "A Conjuradora das Marés",
+    "id_imagem": "Nami",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Uma vastaya marinha da tribo Marai, Nami se aventurou na superfície em busca de uma pedra lunar para salvar seu povo. Ela comanda o poder das marés para proteger seus aliados e subjugar seus inimigos.",
+    "tags": ["peixe", "onda", "cura"],
+    "build": ["2065", "3117", "3107", "3179", "3050", "4646"]
+  },
+  {
+    "nome": "Nasus",
+    "titulo": "O Curador das Areias",
+    "id_imagem": "Nasus",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um ser Ascendente da antiga Shurima, Nasus é um guardião do conhecimento e um estrategista genial. Ele se culpa pela queda de seu irmão Renekton e agora vaga pelo deserto, acumulando poder para um confronto inevitável.",
+    "tags": ["farm", "stack", "cachorro"],
+    "build": ["3078", "3111", "3110", "3065", "3143", "3083"]
+  },
+  {
+    "nome": "Nautilus",
+    "titulo": "O Titã das Profundezas",
+    "id_imagem": "Nautilus",
+    "lanes": ["Support"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um marinheiro traído e deixado para morrer no fundo do mar, Nautilus ressurgiu como um gigante de armadura, fundido a seu escafandro. Ele assombra as águas de Águas de Sentina, arrastando os gananciosos para as profundezas com sua âncora.",
+    "tags": ["ancora", "profundezas", "cc"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3047"]
+  },
+  {
+    "nome": "Neeko",
+    "titulo": "A Camaleoa Curiosa",
+    "id_imagem": "Neeko",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Uma vastaya de uma tribo perdida, Neeko pode mudar sua aparência para se assemelhar a qualquer outro ser vivo. Curiosa e otimista, ela busca um novo lar para seu povo enquanto tenta entender os costumes estranhos dos humanos.",
+    "tags": ["transformação", "vastaya", "camaleão"],
+    "build": ["4633", "3157", "4645", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Nidalee",
+    "titulo": "A Caçadora Bestial",
+    "id_imagem": "Nidalee",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino", "Mago"],
+    "descricao": "Uma caçadora que foi criada nas selvas de Ixtal, Nidalee defende seu território com ferocidade. Ela pode se transformar em um puma, combinando a magia humana com instintos felinos para perseguir e eliminar invasores.",
+    "tags": ["lança", "puma", "transformação"],
+    "build": ["3100", "4645", "3157", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Nilah",
+    "titulo": "A Alegria Irrestrita",
+    "id_imagem": "Nilah",
+    "lanes": ["ADC"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Uma guerreira ascética que fez um pacto com o Demônio da Alegria. Nilah empunha um chicote de água viva e busca os maiores desafios do mundo, enfrentando ameaças épicas com um sorriso e uma alegria contagiante.",
+    "tags": ["demonio", "alegria", "chicote"],
+    "build": ["6676", "3033", "3031", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Nocturne",
+    "titulo": "O Eterno Pesadelo",
+    "id_imagem": "Nocturne",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "A personificação demoníaca do pesadelo, Nocturne é uma força primordial de puro terror. Ele caça no reino dos sonhos, alimentando-se do medo dos mortais e mergulhando o mundo na escuridão absoluta.",
+    "tags": ["pesadelo", "escuridão", "medo"],
+    "build": ["3078", "3153", "3053", "3179", "3026", "3047"]
+  },
+  {
+    "nome": "Nunu & Willump",
+    "titulo": "O Garoto e seu Yeti",
+    "id_imagem": "Nunu",
+    "lanes": ["Jungle"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um jovem garoto e seu melhor amigo, um yeti chamado Willump, em uma aventura por Freljord. Juntos, eles espalham alegria e travessuras com bolas de neve gigantes, buscando a mãe de Nunu e a magia do coração de Freljord.",
+    "tags": ["yeti", "bola de neve", "freljord"],
+    "build": ["3068", "3111", "3110", "3190", "3083", "4637"]
+  },
+  {
+    "nome": "Ornn",
+    "titulo": "O Fogo sob a Montanha",
+    "id_imagem": "Ornn",
+    "lanes": ["Top"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "O semideus freljordano da forja e do artesanato. Ornn vive em reclusão sob um vulcão, criando itens de qualidade inigualável. Ele é um mestre ferreiro que valoriza o trabalho duro e a perfeição acima de tudo.",
+    "tags": ["forja", "cabra", "itens"],
+    "build": ["6662", "3111", "3083", "3110", "3068", "3190"]
+  },
+  {
+    "nome": "Olaf",
+    "titulo": "O Berserker",
+    "id_imagem": "Olaf",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um guerreiro berserker de Freljord que foi profetizado a ter uma morte pacífica. Horrorizado, Olaf agora busca uma morte gloriosa em combate, lançando-se em batalhas impossíveis com uma fúria imparável.",
+    "tags": ["berserker", "machados", "imortal"],
+    "build": ["3133", "3053", "6333", "3065", "3143", "3047"]
+  },
+  {
+    "nome": "Orianna",
+    "titulo": "A Donzela Mecânica",
+    "id_imagem": "Orianna",
+    "lanes": ["Mid"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Uma mulher que, à beira da morte, teve seu corpo substituído por mecanismos de relojoaria. Orianna é uma maravilha tecnológica que explora o mundo com sua esfera mágica, tentando entender a humanidade que perdeu.",
+    "tags": ["esfera", "robô", "piltover"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Pantheon",
+    "titulo": "A Lança Indestrutível",
+    "id_imagem": "Pantheon",
+    "lanes": ["Top", "Mid", "Support", "Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Um guerreiro mortal chamado Atreus que sobreviveu à destruição do Aspecto da Guerra que o possuía. Agora, como Pantheon renascido, ele luta com a força da vontade humana contra deuses, demônios e monstros.",
+    "tags": ["esparta", "pulo", "lança"],
+    "build": ["6696", "3071", "3161", "3053", "3026", "3111"]
+  },
+  {
+    "nome": "Poppy",
+    "titulo": "A Guardiã do Martelo",
+    "id_imagem": "Poppy",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Uma yordle de Demacia com uma missão sagrada: encontrar o 'Herói de Demacia', digno de empunhar seu martelo lendário. Inabalavelmente determinada, Poppy não percebe que ela mesma pode ser a heroína que procura.",
+    "tags": ["yordle", "martelo", "demacia"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Pyke",
+    "titulo": "O Estripador das Águas Sangrentas",
+    "id_imagem": "Pyke",
+    "lanes": ["Support", "Mid"],
+    "classes": ["Assassino", "Suporte"],
+    "descricao": "Um arpoador que foi traído por sua tripulação e devorado por um peixe-jaula. Ressuscitado por forças misteriosas, Pyke agora assombra as docas de Águas de Sentina, caçando e executando aqueles em sua lista de vingança.",
+    "tags": ["fantasma", "reset", "dinheiro"],
+    "build": ["3142", "3179", "6696", "3134", "3026", "3158"]
+  },
+  {
+    "nome": "Qiyana",
+    "titulo": "A Imperatriz dos Elementos",
+    "id_imagem": "Qiyana",
+    "lanes": ["Mid"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "A princesa de Ixaocan e mestra da magia elemental. Qiyana é arrogante e ambiciosa, acreditando que seu domínio sobre a terra, a água e a vegetação lhe dá o direito de governar tudo e todos.",
+    "tags": ["elementos", "ixtal", "imperatriz"],
+    "build": ["6696", "3142", "3179", "3071", "3026", "3158"]
+  },
+  {
+    "nome": "Quinn",
+    "titulo": "As Asas de Demacia",
+    "id_imagem": "Quinn",
+    "lanes": ["Top"],
+    "classes": ["Atirador", "Assassino"],
+    "descricao": "Uma patrulheira de elite de Demacia que forma uma dupla inseparável com sua águia, Valor. Juntos, eles se aventuram em território inimigo, realizando missões de reconhecimento e combate com velocidade e precisão.",
+    "tags": ["demacia", "aguia", "valor"],
+    "build": ["6676", "3031", "3036", "3142", "3072", "3047"]
+  },
+  {
+    "nome": "Rakan",
+    "titulo": "O Encantador",
+    "id_imagem": "Rakan",
+    "lanes": ["Support"],
+    "classes": ["Suporte"],
+    "descricao": "Um vastaya charmoso e o maior dançarino de batalha de sua tribo. Rakan é o parceiro de Xayah, usando sua agilidade e charme para distrair e desarmar inimigos enquanto apoia a causa de sua amada.",
+    "tags": ["vastaya", "dançarino", "charme"],
+    "build": ["3107", "3117", "3190", "3179", "3050", "4646"]
+  },
+  {
+    "nome": "Rammus",
+    "titulo": "O Tatu Blindado",
+    "id_imagem": "Rammus",
+    "lanes": ["Jungle"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Uma criatura enigmática e blindada que vaga pelo deserto de Shurima. Rammus é um ser de poucas palavras, preferindo se comunicar rolando em alta velocidade e provocando seus inimigos com sua carapaça de espinhos. Ok.",
+    "tags": ["tatu", "rolar", "ok"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Rek'Sai",
+    "titulo": "A Escavadora do Vazio",
+    "id_imagem": "RekSai",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador"],
+    "descricao": "A rainha da espécie Xer'Sai, uma predadora implacável do Vazio. Rek'Sai escava túneis sob o deserto de Shurima, usando suas vibrações para localizar presas e emergir da terra para um ataque surpresa e mortal.",
+    "tags": ["vazio", "tunel", "predador"],
+    "build": ["3078", "3071", "3053", "3143", "3026", "3047"]
+  },
+  {
+    "nome": "Rell",
+    "titulo": "A Dama de Ferro",
+    "id_imagem": "Rell",
+    "lanes": ["Support"],
+    "classes": ["Tanque"],
+    "descricao": "Uma fugitiva de uma academia da Rosa Negra, Rell é uma arma viva com o poder da ferromancia, o controle sobre o metal. Montada em seu cavalo de aço, ela luta para derrubar Noxus e libertar outras crianças como ela.",
+    "tags": ["metal", "cavalo", "noxus"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3047"]
+  },
+  {
+    "nome": "Renata Glasc",
+    "titulo": "A Baronesa da Química",
+    "id_imagem": "Renata",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Uma poderosa Baronesa da Química de Zaun, Renata Glasc construiu seu império com tecnologia quimtec de ponta. Ela fortalece seus aliados e manipula seus inimigos, provando que todos acabam trabalhando para ela.",
+    "tags": ["zaun", "quimtec", "controle"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Renekton",
+    "titulo": "O Carniceiro das Areias",
+    "id_imagem": "Renekton",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um ser Ascendente de Shurima que foi enlouquecido após séculos de aprisionamento. Renekton agora é uma fera consumida pela fúria, caçando seu irmão Nasus, a quem ele culpa por sua desgraça.",
+    "tags": ["shurima", "crocodilo", "furia"],
+    "build": ["3153", "3071", "3053", "3161", "3026", "3047"]
+  },
+  {
+    "nome": "Riven",
+    "titulo": "A Exilada",
+    "id_imagem": "Riven",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Uma ex-mestre de espadas do exército de Noxus, Riven se exilou após se desiludir com a brutalidade do império. Ela agora vaga por Ionia, buscando redenção por seu passado enquanto empunha sua espada rúnica quebrada.",
+    "tags": ["combo", "pulos", "espada"],
+    "build": ["3071", "6696", "3161", "3053", "3026", "3158"]
+  },
+  {
+    "nome": "Rengar",
+    "titulo": "O Acossador da Alcateia",
+    "id_imagem": "Rengar",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "Um caçador de troféus vastaya que vive pela emoção da caçada. Rengar coleciona as cabeças das criaturas mais perigosas de Runeterra, sempre em busca de um desafio maior, especialmente seu rival, Kha'Zix.",
+    "tags": ["caçador", "trofeu", "vastaya"],
+    "build": ["6696", "3142", "3179", "3036", "3071", "3158"]
+  },
+  {
+    "nome": "Rumble",
+    "titulo": "A Ameaça Mecânica",
+    "id_imagem": "Rumble",
+    "lanes": ["Mid", "Top"],
+    "classes": ["Lutador", "Mago"],
+    "descricao": "Um inventor yordle temperamental que construiu um traje mecânico a partir de sucata. Dentro de sua máquina, 'Tristy', Rumble luta para provar que a tecnologia yordle é superior a qualquer outra.",
+    "tags": ["yordle", "mecha", "fogo"],
+    "build": ["4645", "3157", "3089", "3135", "4629", "3020"]
+  },
+  {
+    "nome": "Ryze",
+    "titulo": "O Mago Rúnico",
+    "id_imagem": "Ryze",
+    "lanes": ["Mid", "Top"],
+    "classes": ["Mago", "Lutador"],
+    "descricao": "Um arquimago antigo encarregado de uma tarefa impossível: encontrar e esconder as Runas Globais, artefatos que podem destruir o mundo. Ryze viaja por Runeterra, carregando o peso do conhecimento que poderia aniquilar tudo.",
+    "tags": ["runas", "teleporte", "mago"],
+    "build": ["6653", "4628", "3089", "4629", "3135", "3020"]
+  },
+  {
+    "nome": "Samira",
+    "titulo": "A Rosa do Deserto",
+    "id_imagem": "Samira",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma mercenária de Noxus que vive pela emoção do combate. Samira combina tiros de pistola com ataques de espada em um balé mortal, buscando os trabalhos mais perigosos e estilosos que o dinheiro pode comprar.",
+    "tags": ["estilo", "combo", "mercenaria"],
+    "build": ["6671", "3031", "3033", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Sejuani",
+    "titulo": "A Fúria do Inverno",
+    "id_imagem": "Sejuani",
+    "lanes": ["Jungle"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "A brutal Mãe de Guerra da Garra do Inverno, uma das tribos mais temidas de Freljord. Montada em seu javali, Bristle, Sejuani lidera suas tropas em ataques implacáveis, buscando conquistar toda Freljord pela força.",
+    "tags": ["freljord", "javali", "gelo"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Senna",
+    "titulo": "A Redentora",
+    "id_imagem": "Senna",
+    "lanes": ["Support"],
+    "classes": ["Atirador", "Suporte"],
+    "descricao": "Uma Sentinela da Luz que foi aprisionada na lanterna de Thresh. Após escapar, Senna agora empunha a escuridão que a amaldiçoou, usando seu canhão de relíquia para lutar contra a Névoa Negra ao lado de seu marido, Lucian.",
+    "tags": ["névoa", "sentinela", "almas"],
+    "build": ["3085", "3009", "3031", "3036", "3142", "4646"]
+  },
+  {
+    "nome": "Sett",
+    "titulo": "O Chefe",
+    "id_imagem": "Sett",
+    "lanes": ["Top", "Mid"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Filho de uma vastaya e um humano, Sett se tornou o chefe do submundo do crime de Ionia. Ele comanda as arenas de luta com seus punhos, resolvendo qualquer problema com força bruta e uma determinação inabalável.",
+    "tags": ["soco", "jojo", "chefe"],
+    "build": ["3153", "3078", "3053", "3161", "3026", "3047"]
+  },
+  {
+    "nome": "Seraphine",
+    "titulo": "A Cantora Sonhadora",
+    "id_imagem": "Seraphine",
+    "lanes": ["Support", "Mid"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Uma estrela pop de Piltover e Zaun que pode ouvir a alma das pessoas como uma canção. Seraphine usa sua música e sua plataforma para inspirar união e esperança, sonhando em conectar as duas cidades.",
+    "tags": ["musica", "palco", "cura"],
+    "build": ["4646", "2065", "3117", "3107", "3179", "3050"]
+  },
+  {
+    "nome": "Shaco",
+    "titulo": "O Bufão Demoníaco",
+    "id_imagem": "Shaco",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino"],
+    "descricao": "Uma marionete demoníaca que se deleita com o assassinato e o caos. Shaco é um enigma mortal, usando truques, caixas surpresa e sua capacidade de se clonar para aterrorizar e matar suas vítimas com uma risada maníaca.",
+    "tags": ["palhaço", "caixa", "invisibilidade"],
+    "build": ["6676", "3031", "3036", "3142", "3072", "3158"]
+  },
+  {
+    "nome": "Shen",
+    "titulo": "O Olho do Crepúsculo",
+    "id_imagem": "Shen",
+    "lanes": ["Top"],
+    "classes": ["Tanque"],
+    "descricao": "O Olho do Crepúsculo e líder da ordem Kinkou, Shen tem a tarefa de manter o equilíbrio entre o mundo espiritual e o material. Com sua lâmina espiritual, ele protege Ionia, aparecendo onde for necessário para preservar a ordem.",
+    "tags": ["ninja", "proteção", "teleporte"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Shyvana",
+    "titulo": "A Meio-Dragão",
+    "id_imagem": "Shyvana",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Uma meio-dragão dividida entre dois mundos. Shyvana serve a Demacia como uma guerreira de elite, mas luta para controlar a fúria dracônica dentro de si, que pode irromper em uma forma de dragão aterrorizante.",
+    "tags": ["dragão", "fogo", "transformação"],
+    "build": ["3078", "3153", "3053", "3161", "3026", "3047"]
+  },
+  {
+    "nome": "Sylas",
+    "titulo": "O Abjugado",
+    "id_imagem": "Sylas",
+    "lanes": ["Mid", "Top"],
+    "classes": ["Mago", "Assassino"],
+    "descricao": "Um mago revolucionário de Demacia que foi aprisionado por seus poderes. Sylas escapou e agora lidera uma rebelião de magos, usando suas correntes para roubar a magia de seus opressores e destruir o reino.",
+    "tags": ["correntes", "roubo", "revolução"],
+    "build": ["6655", "3100", "4645", "3157", "3089", "3020"]
+  },
+  {
+    "nome": "Singed",
+    "titulo": "O Químico Louco",
+    "id_imagem": "Singed",
+    "lanes": ["Top"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um químico brilhante e amoral de Zaun, Singed ultrapassou os limites da ciência e da ética. Ele deixa um rastro de veneno por onde passa, usando suas misturas tóxicas para derrotar inimigos e conduzir seus experimentos.",
+    "tags": ["veneno", "quimico", "zaun"],
+    "build": ["6653", "4633", "3110", "3111", "3083", "3143"]
+  },
+  {
+    "nome": "Sion",
+    "titulo": "O Colosso Morto-Vivo",
+    "id_imagem": "Sion",
+    "lanes": ["Top"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um herói de guerra de Noxus de uma era passada, Sion foi ressuscitado como uma máquina de matar morta-viva. Impulsionado por uma fúria sem fim, ele avança implacavelmente no campo de batalha, um colosso de destruição.",
+    "tags": ["noxus", "morto-vivo", "colosso"],
+    "build": ["3068", "6662", "3111", "3083", "3110", "3143"]
+  },
+  {
+    "nome": "Sivir",
+    "titulo": "A Mestra da Batalha",
+    "id_imagem": "Sivir",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma capitã mercenária e caçadora de tesouros de Shurima. Sivir é a última descendente da linhagem real de Azir, empunhando uma lendária lâmina em forma de cruz. Ela luta por lucro, mas o destino do império pode recair sobre seus ombros.",
+    "tags": ["shurima", "bumerangue", "mercenaria"],
+    "build": ["6676", "3031", "3036", "3072", "3085", "3006"]
+  },
+  {
+    "nome": "Smolder",
+    "titulo": "O Dragãozinho Impetuoso",
+    "id_imagem": "Smolder",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Um jovem dragão imperial que está aprendendo a dominar suas chamas. Brincalhão e ansioso para provar seu valor, Smolder espirra fogo em tudo que se move, sonhando em se tornar um grande dragão como sua mãe.",
+    "tags": ["dragão", "fogo", "stack"],
+    "build": ["3078", "3124", "3006", "3161", "3036", "3026"]
+  },
+  {
+    "nome": "Thresh",
+    "titulo": "O Guardião das Correntes",
+    "id_imagem": "Thresh",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Tanque"],
+    "descricao": "Um espírito sádico da Ilha das Sombras, Thresh é um colecionador de almas. Ele se deleita em torturar os vivos e os mortos, aprisionando suas almas em sua lanterna para um tormento eterno.",
+    "tags": ["lanterna", "gancho", "almas"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3117"]
+  },
+  {
+    "nome": "Skarner",
+    "titulo": "A Vanguarda de Cristal",
+    "id_imagem": "Skarner",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um Brackern, uma antiga raça de escorpiões de cristal. Skarner foi despertado para proteger os cristais que contêm as consciências de seu povo, caçando implacavelmente aqueles que os roubaram.",
+    "tags": ["escorpião", "cristal", "shurima"],
+    "build": ["3078", "3071", "3053", "3143", "3026", "3047"]
+  },
+  {
+    "nome": "Sona",
+    "titulo": "A Mestra das Cordas",
+    "id_imagem": "Sona",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Uma musicista virtuosa que só se comunica através de seu instrumento mágico, o etwahl. Sona toca melodias que podem curar aliados, fortalecer seus espíritos ou criar ondas sonoras devastadoras contra seus inimigos.",
+    "tags": ["musica", "aura", "muda"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Soraka",
+    "titulo": "A Filha das Estrelas",
+    "id_imagem": "Soraka",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Uma andarilha celestial que sacrificou sua imortalidade para descer a Runeterra e curar os mortais. Soraka usa a magia das estrelas para proteger e restaurar a vida, mesmo que isso custe sua própria vitalidade.",
+    "tags": ["cura", "estrela", "silencio"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+  {
+    "nome": "Swain",
+    "titulo": "O Grande General Noxiano",
+    "id_imagem": "Swain",
+    "lanes": ["Support", "Mid"],
+    "classes": ["Mago", "Lutador"],
+    "descricao": "O Grande General de Noxus, um governante visionário que comanda o império com uma mente estratégica e o poder de um demônio. Swain enxerga segredos que ninguém mais vê, liderando seus exércitos para a glória.",
+    "tags": ["noxus", "demonio", "general"],
+    "build": ["6653", "3157", "4629", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Syndra",
+    "titulo": "A Soberana Sombria",
+    "id_imagem": "Syndra",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Uma maga ioniana com um poder imenso, Syndra é uma mestra da magia sombria. Ela manipula esferas de energia negra, buscando poder ilimitado e se recusando a ser controlada por quem quer que seja.",
+    "tags": ["esferas", "ionia", "burst"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Twisted Fate",
+    "titulo": "O Mestre das Cartas",
+    "id_imagem": "TwistedFate",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Um jogador e trapaceiro infame, Twisted Fate viaja pelo mundo com seu charme e suas cartas mágicas. Ele sempre tem um ás na manga, seja para ganhar uma aposta ou para escapar de uma situação perigosa.",
+    "tags": ["cartas", "teleporte", "ouro"],
+    "build": ["3100", "3085", "3089", "4645", "3157", "3020"]
+  },
+  {
+    "nome": "Teemo",
+    "titulo": "O Explorador Veloz",
+    "id_imagem": "Teemo",
+    "lanes": ["Top"],
+    "classes": ["Atirador", "Mago"],
+    "descricao": "Um batedor yordle de Bandópolis, Teemo é uma lenda entre seus pares. Apesar de sua aparência fofa, ele é um soldado eficiente que usa dardos venenosos e cogumelos explosivos para proteger sua terra natal.",
+    "tags": ["cogumelo", "invisivel", "yordle"],
+    "build": ["3115", "6653", "4645", "3089", "3135", "3111"]
+  },
+  {
+    "nome": "Twitch",
+    "titulo": "O Semeador da Peste",
+    "id_imagem": "Twitch",
+    "lanes": ["ADC"],
+    "classes": ["Atirador", "Assassino"],
+    "descricao": "Um rato mutante de Zaun obcecado por sujeira e armado com uma besta quimicamente potente. Twitch se esgueira pelas sombras, espalhando praga e eliminando seus alvos com virotes venenosos.",
+    "tags": ["rato", "veneno", "invisibilidade"],
+    "build": ["3153", "3085", "3031", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Udyr",
+    "titulo": "O Espírito Andarilho",
+    "id_imagem": "Udyr",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um xamã freljordano que canaliza os espíritos de animais primordiais. Udyr alterna entre as posturas do urso, javali, carneiro e fênix para se adaptar a qualquer situação de combate, personificando a fúria selvagem de Freljord.",
+    "tags": ["espiritos", "freljord", "posturas"],
+    "build": ["3078", "3071", "3053", "3143", "3026", "3047"]
+  },
+  {
+    "nome": "Urgot",
+    "titulo": "O Encouraçado",
+    "id_imagem": "Urgot",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Atirador"],
+    "descricao": "Um antigo carrasco noxiano que foi traído e forçado a trabalhar nas minas de Zaun. Urgot se reconstruiu como um colosso de metal e carne, pregando que apenas os mais fortes merecem sobreviver.",
+    "tags": ["zaun", "pernas", "execução"],
+    "build": ["3071", "3053", "3133", "3143", "3026", "3047"]
+  },
+  {
+    "nome": "Tahm Kench",
+    "titulo": "O Rei do Rio",
+    "id_imagem": "TahmKench",
+    "lanes": ["Support", "Top"],
+    "classes": ["Suporte", "Tanque"],
+    "descricao": "O Rei do Rio, um demônio da gula que viaja pelas águas de Runeterra. Tahm Kench faz pactos com os desesperados, oferecendo-lhes o que desejam em troca de um lugar em sua barriga quando a dívida vencer.",
+    "tags": ["demonio", "rio", "devorar"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Taliyah",
+    "titulo": "A Tecelã de Pedras",
+    "id_imagem": "Taliyah",
+    "lanes": ["Jungle", "Mid"],
+    "classes": ["Mago"],
+    "descricao": "Uma maga nômade de Shurima com o poder de tecer pedras. Taliyah viaja pelo mundo para aprender a controlar seus poderes e proteger seu povo, surfando em rochas e moldando a terra à sua vontade.",
+    "tags": ["pedra", "shurima", "nomade"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Talon",
+    "titulo": "A Sombra da Lâmina",
+    "id_imagem": "Talon",
+    "lanes": ["Jungle", "Mid"],
+    "classes": ["Assassino"],
+    "descricao": "Um assassino das sombras que serve à casa Du Couteau em Noxus. Talon é um mestre das lâminas e do parkour, escalando paredes e saltando sobre obstáculos para eliminar seus alvos sem deixar rastros.",
+    "tags": ["parkour", "adaga", "noxus"],
+    "build": ["6696", "3142", "3179", "3071", "3026", "3158"]
+  },
+  {
+    "nome": "Vayne",
+    "titulo": "A Caçadora Noturna",
+    "id_imagem": "Vayne",
+    "lanes": ["ADC", "Top"],
+    "classes": ["Atirador", "Assassino"],
+    "descricao": "Uma caçadora de monstros implacável de Demacia. Após sua família ser morta por um demônio, Shauna Vayne dedicou sua vida a erradicar as criaturas das trevas, usando bestas de pulso e virotes de prata.",
+    "tags": ["prata", "rolamento", "true damage"],
+    "build": ["3087", "3124", "3085", "3031", "3036", "3006"]
+  },
+  {
+    "nome": "Taric",
+    "titulo": "O Escudo de Valoran",
+    "id_imagem": "Taric",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Lutador"],
+    "descricao": "O Aspecto do Protetor, Taric é um guardião cósmico da vida, do amor e da beleza. Exilado de Demacia, ele escalou o Monte Targon e recebeu poderes divinos, que agora usa para proteger o mundo com escudos estelares.",
+    "tags": ["escudo", "cura", "proteção"],
+    "build": ["3190", "3109", "3066", "3107", "3800", "3047"]
+  },
+  {
+    "nome": "Varus",
+    "titulo": "A Flecha da Vingança",
+    "id_imagem": "Varus",
+    "lanes": ["ADC", "Mid"],
+    "classes": ["Atirador", "Mago"],
+    "descricao": "Um Darkin composto por dois caçadores ionianos e a entidade ancestral que os possuiu. Varus é um ser de vingança e tragédia, que usa seu arco vivo para disparar flechas de poder sombrio e corruptor.",
+    "tags": ["darkin", "arco", "corrupção"],
+    "build": ["3142", "3031", "3036", "3072", "3085", "3006"]
+  },
+  {
+    "nome": "Veigar",
+    "titulo": "O Pequeno Mestre do Mal",
+    "id_imagem": "Veigar",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Mago"],
+    "descricao": "Um mestre da magia sombria que busca ser o maior vilão que já existiu. Veigar é um yordle que foi torturado e enlouqueceu, e agora acumula poder arcano para provar sua maldade, embora seus planos nem sempre saiam como esperado.",
+    "tags": ["mal", "stack", "explosão"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Trundle",
+    "titulo": "O Rei dos Trolls",
+    "id_imagem": "Trundle",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "O Rei dos Trolls, Trundle usou sua astúcia para enganar seu povo e tomar o trono. Ele empunha um porrete de Gelo Verdadeiro, roubando a força de seus inimigos e moldando o campo de batalha a seu favor.",
+    "tags": ["troll", "pilar", "rei"],
+    "build": ["3153", "3078", "3111", "3110", "3065", "3143"]
+  },
+  {
+    "nome": "Tristana",
+    "titulo": "A Artilheira Yordle",
+    "id_imagem": "Tristana",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma artilheira yordle dos Batedores de Bandópolis. Armada com seu canhão, Boomer, Tristana é uma soldado corajosa e otimista, sempre pronta para a ação e para saltar no meio da batalha.",
+    "tags": ["yordle", "canhão", "pulo"],
+    "build": ["6671", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Tryndamere",
+    "titulo": "O Rei Bárbaro",
+    "id_imagem": "Tryndamere",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "O Rei Bárbaro de Freljord, cuja tribo foi aniquilada por Aatrox. Tryndamere sobreviveu graças a uma fúria imortal que lhe permite desafiar a própria morte, buscando vingança com sua espada colossal.",
+    "tags": ["furia", "imortal", "freljord"],
+    "build": ["3153", "3085", "3031", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Viego",
+    "titulo": "O Rei Destruído",
+    "id_imagem": "Viego",
+    "lanes": ["Jungle"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "O Rei Destruído, cujo amor obsessivo por sua rainha, Isolde, causou a Ruína e a criação da Ilha das Sombras. Viego agora comanda a Névoa Negra, buscando fragmentos da alma de sua amada para trazê-la de volta.",
+    "tags": ["névoa", "possessão", "espada"],
+    "build": ["3153", "3078", "3053", "3071", "3026", "3006"]
+  },
+  {
+    "nome": "Vel'Koz",
+    "titulo": "O Olho do Vazio",
+    "id_imagem": "Velkoz",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Mago"],
+    "descricao": "Uma criatura do Vazio obcecada por conhecimento. Vel'Koz viaja por Runeterra desintegrando tudo o que encontra para analisar sua composição. Ele é uma máquina de pesquisa letal, buscando entender o mundo material.",
+    "tags": ["vazio", "olho", "laser"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Vex",
+    "titulo": "A Melancolista",
+    "id_imagem": "Vex",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Uma yordle melancólica que odeia a felicidade e se deleita na angústia. Acompanhada por sua Sombra, Vex usa magia para espalhar o desânimo e interromper os movimentos de inimigos excessivamente animados.",
+    "tags": ["yordle", "sombra", "tristeza"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+  {
+    "nome": "Vi",
+    "titulo": "A Defensora de Piltover",
+    "id_imagem": "Vi",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Uma ex-criminosa de Zaun que agora trabalha como defensora em Piltover. Vi usa suas manoplas hextec para socar através de paredes e criminosos, resolvendo problemas com uma abordagem direta e muita força bruta.",
+    "tags": ["soco", "policia", "piltover"],
+    "build": ["3078", "3071", "3053", "3161", "3026", "3111"]
+  },
+  {
+    "nome": "Vladimir",
+    "titulo": "O Sanguinário Escarlate",
+    "id_imagem": "Vladimir",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Um mestre da hemomancia, uma magia de sangue, Vladimir prolonga sua vida há séculos drenando a essência vital de outros. Ele é uma figura influente na nobreza de Noxus, controlando um culto dedicado à sua arte sombria.",
+    "tags": ["sangue", "sustain", "noxus"],
+    "build": ["4633", "4645", "3089", "3157", "3135", "3020"]
+  },
+  {
+    "nome": "Viktor",
+    "titulo": "O Arauto das Máquinas",
+    "id_imagem": "Viktor",
+    "lanes": ["Mid"],
+    "classes": ["Mago"],
+    "descricao": "Um cientista de Zaun que acredita na 'Gloriosa Evolução', a substituição da carne frágil por aprimoramentos hextec. Viktor busca libertar a humanidade de suas fraquezas, vendo a tecnologia como o único caminho para o progresso.",
+    "tags": ["zaun", "evolução", "hextec"],
+    "build": ["6655", "3100", "4645", "3089", "3157", "3020"]
+  },
+  {
+    "nome": "Xayah",
+    "titulo": "A Rebelde",
+    "id_imagem": "Xayah",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma revolucionária vastaya determinada a salvar seu povo da extinção. Xayah é precisa e mortal, usando suas plumas afiadas para lutar contra aqueles que ameaçam a magia de Ionia, ao lado de seu parceiro, Rakan.",
+    "tags": ["penas", "rebelde", "vastaya"],
+    "build": ["3087", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Volibear",
+    "titulo": "A Tempestade Implacável",
+    "id_imagem": "Volibear",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "O semideus da tempestade e da fúria de Freljord. Volibear representa a força indomável da natureza, lutando contra a civilização e a fraqueza para devolver sua terra ao seu estado selvagem e primordial.",
+    "tags": ["urso", "tempestade", "freljord"],
+    "build": ["3078", "3071", "3053", "3143", "3026", "3047"]
+  },
+  {
+    "nome": "Warwick",
+    "titulo": "A Ira Descontrolada de Zaun",
+    "id_imagem": "Warwick",
+    "lanes": ["Jungle", "Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um monstro criado por experimentos dolorosos em Zaun, Warwick é uma fera que caça os criminosos da cidade. Guiado pelo cheiro de sangue, ele é uma força implacável de fúria e garras de aço.",
+    "tags": ["lobo", "sangue", "caça"],
+    "build": ["3153", "3078", "3053", "3143", "3065", "3111"]
+  },
+  {
+    "nome": "Xin Zhao",
+    "titulo": "O Senescal de Demacia",
+    "id_imagem": "XinZhao",
+    "lanes": ["Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "O Senescal de Demacia, um guerreiro leal à família real Lightshield. Resgatado das arenas de Noxus, Xin Zhao agora serve a Demacia com sua lança, um guardião feroz e inabalável do trono.",
+    "tags": ["demacia", "lança", "guerreiro"],
+    "build": ["3078", "3071", "3053", "3161", "3026", "3111"]
+  },
+  {
+    "nome": "Wukong",
+    "titulo": "O Macaco Rei",
+    "id_imagem": "MonkeyKing",
+    "lanes": ["Top", "Jungle"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "Um vastaya brincalhão que usa sua força, agilidade e um bastão mágico para enganar seus oponentes. Wukong é um guerreiro astuto que busca se tornar o maior de todos, aprendendo com o Mestre Yi.",
+    "tags": ["vastaya", "clone", "bastão"],
+    "build": ["3078", "3071", "3053", "3161", "3026", "3047"]
+  },
+  {
+    "nome": "Yasuo",
+    "titulo": "O Imperdoável",
+    "id_imagem": "Yasuo",
+    "lanes": ["Mid", "Top"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Um espadachim ioniano com domínio sobre o vento, injustamente acusado de assassinar seu mestre. Yasuo vaga pelo mundo como um fugitivo, buscando o verdadeiro culpado enquanto luta contra aqueles que o caçam.",
+    "tags": ["hasagi", "vento", "critico"],
+    "build": ["3153", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Xerath",
+    "titulo": "O Mago Ascendente",
+    "id_imagem": "Xerath",
+    "lanes": ["Mid", "Support"],
+    "classes": ["Mago"],
+    "descricao": "Um mago Ascendente de Shurima, Xerath é um ser de pura energia arcana. Traído e aprisionado, ele agora está livre, buscando poder absoluto e vingança contra aqueles que o injustiçaram.",
+    "tags": ["shurima", "energia", "artilharia"],
+    "build": ["6655", "4645", "3089", "3135", "3157", "3020"]
+  },
+{
+    "nome": "Yone",
+    "titulo": "O Inesquecido",
+    "id_imagem": "Yone",
+    "lanes": ["Mid", "Top"],
+    "classes": ["Assassino", "Lutador"],
+    "descricao": "O meio-irmão de Yasuo, morto em um duelo contra ele. Yone retornou do mundo espiritual com o poder de um demônio caçador, agora ele usa suas duas espadas, uma mortal e outra espiritual, para caçar outros demônios.",
+    "tags": ["espirito", "demonio", "espadas"],
+    "build": ["3153", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Yorick",
+    "titulo": "O Pastor de Almas",
+    "id_imagem": "Yorick",
+    "lanes": ["Top"],
+    "classes": ["Lutador", "Tanque"],
+    "descricao": "O último sobrevivente de uma ordem religiosa esquecida, Yorick é amaldiçoado a ser mais do que um simples mortal. Ele comanda os espíritos da Névoa Negra e sua Donzela para lutar contra a Ruína.",
+    "tags": ["coveiro", "invocação", "névoa"],
+    "build": ["3078", "3071", "3179", "3053", "3065", "3111"]
+  },
+{
+    "nome": "Yunara",
+    "titulo": "A Fé Inabalável",
+    "id_imagem": "Yunara",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": " Yunara passou séculos isolada no Reino Espiritual treinando com Aion Er'na, uma lendária relíquia Kinkou. Apesar dos sacrifícios, o juramento de Yunara de varrer o desequilíbrio e os conflitos das terras ionianas permanece intacto, assim como sua fé.",
+    "tags": ["fé", "perfeição", "area"],
+    "build": ["6671", "3031", "3085", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Yuumi",
+    "titulo": "A Gata Mágica",
+    "id_imagem": "Yuumi",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Uma gata mágica em busca de sua mestra, Norra. Yuumi viaja por Runeterra através de portais em seu Livro dos Portais, fazendo amizade com novos companheiros e os protegendo com escudos e curas mágicas.",
+    "tags": ["gato", "livro", "cura"],
+    "build": ["3107", "3117", "3179", "3050", "3190", "4646"]
+  },
+    {
+    "nome": "Zaahen",
+    "titulo": "O Indissociável",
+    "id_imagem": "Zaahen",
+    "lanes": ["Top", "Jungle"],
+    "classes": ["Lutador", "Assassino"],
+    "descricao": "Um deus caído com poder divino e profano, Zaahen caça os outros Darkin em constante desafio à corrupção que ameaça consumi-lo. Outrora selado por livre vontade em sua glaive para evitar o jugo da loucura, ele agora se vê liberto, de coração nobre e propósito brutal.",
+    "tags": ["deus", "caçador", "darkin"],
+    "build": ["6696", "3071", "3142", "3053", "3026", "3158"]
+  },
+  {
+    "nome": "Zac",
+    "titulo": "A Arma Secreta",
+    "id_imagem": "Zac",
+    "lanes": ["Jungle"],
+    "classes": ["Tanque", "Lutador"],
+    "descricao": "Um ser amorfo nascido de um experimento quimtec em Zaun. Criado com amor por seus pais adotivos, Zac é um guardião de bom coração que usa seu corpo elástico para proteger os inocentes e saltar sobre seus inimigos.",
+    "tags": ["gosma", "pulo", "zaun"],
+    "build": ["3068", "3111", "3110", "3083", "3143", "6662"]
+  },
+  {
+    "nome": "Zed",
+    "titulo": "O Mestre das Sombras",
+    "id_imagem": "Zed",
+    "lanes": ["Mid", "Jungle"],
+    "classes": ["Assassino"],
+    "descricao": "O mestre da Ordem das Sombras, Zed abraçou a magia sombria proibida para derrotar os inimigos de Ionia. Ele acredita que a tradição é uma fraqueza e treina seus seguidores para matar qualquer um que ameace sua nação.",
+    "tags": ["sombra", "shuriken", "morte"],
+    "build": ["6696", "3142", "3179", "3071", "3026", "3158"]
+  },
+  {
+    "nome": "Zeri",
+    "titulo": "A Faísca de Zaun",
+    "id_imagem": "Zeri",
+    "lanes": ["ADC"],
+    "classes": ["Atirador"],
+    "descricao": "Uma jovem de Zaun com uma conexão única com a eletricidade. Zeri canaliza sua magia volátil para se mover em alta velocidade e disparar rajadas elétricas, lutando com um coração generoso para proteger sua comunidade.",
+    "tags": ["eletrico", "velocidade", "zaun"],
+    "build": ["3087", "3085", "3031", "3036", "3072", "3006"]
+  },
+  {
+    "nome": "Ziggs",
+    "titulo": "O Especialista em Hexplosivos",
+    "id_imagem": "Ziggs",
+    "lanes": ["Mid", "ADC"],
+    "classes": ["Mago"],
+    "descricao": "Um especialista em hexplosivos de Zaun, Ziggs é um yordle que ama explosões mais do que tudo. Ele usa um arsenal de bombas, minas e sua 'Megabomba Infernal' para demolir estruturas e inimigos com um entusiasmo maníaco.",
+    "tags": ["yordle", "bomba", "explosão"],
+    "build": ["6653", "4628", "3089", "4645", "3135", "3020"]
+  },
+  {
+    "nome": "Zilean",
+    "titulo": "O Guardião do Tempo",
+    "id_imagem": "Zilean",
+    "lanes": ["Support"],
+    "classes": ["Suporte", "Mago"],
+    "descricao": "Um poderoso mago do tempo cuja terra natal foi destruída pelo Vazio. Afligido com a crono-deslocação, Zilean vive simultaneamente no passado, presente e futuro, buscando uma maneira de reverter a catástrofe.",
+    "tags": ["tempo", "reviver", "bomba"],
+    "build": ["4646", "2065", "3117", "3107", "3179", "3050"]
+  },
+  {
+    "nome": "Zoe",
+    "titulo": "O Aspecto do Crepúsculo",
+    "id_imagem": "Zoe",
+    "lanes": ["Mid"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "A personificação da travessura, imaginação e mudança. Zoe atua como a mensageira cósmica de Targon, anunciando grandes eventos que remodelam mundos com sua magia estelar e espírito brincalhão.",
+    "tags": ["targon", "portal", "bolha"],
+    "build": ["6655", "3100", "4645", "3089", "3135", "3020"]
+  },
+  {
+    "nome": "Zyra",
+    "titulo": "A Ascensão dos Espinhos",
+    "id_imagem": "Zyra",
+    "lanes": ["Support"],
+    "classes": ["Mago", "Suporte"],
+    "descricao": "Nascida de um antigo cataclismo mágico, Zyra é a ira da natureza em forma humanoide. Ela comanda plantas mortais, usando espinhos e vinhas para destruir seus inimigos e espalhar sua semente pelo mundo.",
+    "tags": ["plantas", "controle", "natureza"],
+    "build": ["6653", "3157", "4629", "3089", "3135", "3020"]
+  }
+]
